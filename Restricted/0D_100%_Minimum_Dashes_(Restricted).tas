@@ -1,4 +1,4 @@
-FileTime: 1:54:07.770(402810)
+FileTime: 1:53:57.961(402233)
 #1252x
 
 #Start from Begin
@@ -94,15 +94,29 @@ Read,D5SHC_R,Start
 
 Read,../CelesteTAS/LoadA
 
-Read,D6HC_R,Start
+Read,D6HC0_R,Start
+#Reenter Reflection
+Read,../CelesteTAS/LoadA,0,Control
+   1,L
+   8
+   1,J
+  43
+   1,J
+  30
+   1,R
+   1,F,90
+   1,J
+  46
+
+Read,D6HC1_R,Start
 
 Add 197
- 165
-   1,J
-  83
-Add 7
+  52
    1,S
- 194
+   1,X
+  42
+   1,R
+   8
    1,J
   43
    1,J
